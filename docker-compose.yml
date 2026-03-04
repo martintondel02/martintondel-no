@@ -1,0 +1,7 @@
+services:
+  martin-portfolio:
+    build: .
+    container_name: martin-portfolio
+    ports:
+      - "67:80"
+    restart: unless-stopped
