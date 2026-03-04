@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# MTENK OS — Martin Tøndel Digital Nucleus
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-fidelity, interactive portfolio experience designed as a specialized Mobile Operating System. Engineered for the 2026 web, this project prioritizes ergonomic efficiency, fluid app-based modularity, and high-performance digital architecture.
 
-Currently, two official plugins are available:
+**Live at: [martintondel.no](https://martintondel.no)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 The Vision
+In an era of static pages, **MTENK OS** is a "Living System." It bridges the gap between technical execution and market strategy, providing a tactile, app-driven interface to explore my professional trajectory, technical ecosystem, and personal interests.
 
-## React Compiler
+## 🛠️ Key Modules (Apps)
+- **Profile**: Comprehensive identity brief and strategic growth focus.
+- **Ecosystem**: Showcase of deployed systems including `orgmanager.space`, `AskIt`, and `autodash`.
+- **Trajectory**: Professional career history from executive leadership to specialized logistics.
+- **Academy**: Academic pathway focusing on Digital Communications & Marketing @ BI Norwegian BS.
+- **InstaUI / TweetUI / DiscordUI**: Specialized UI clones demonstrating high-fidelity frontend development skills.
+- **Orbital Defender**: A high-performance arcade minigame optimized for both touch and mouse.
+- **Kernel**: Exploring Linux superiority and my distribution stack (Fedora, Ubuntu, Debian).
+- **Ledger**: Deep dive into decentralized finance (BTC/SOL) and financial sovereignty.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚡ Technical Architecture
+- **Framework**: React 19 + Vite (TypeScript)
+- **Runtime**: Bun (Optimized build & package management)
+- **Animation**: Framer Motion (Spring-based fluid UI transitions)
+- **3D/Visuals**: Three.js + React Three Fiber (Liquid glass effects)
+- **Styling**: Tailwind CSS 4 (Custom design system)
+- **Audio**: Custom tactile UI sound engine (iOS-inspired)
+- **Infrastructure**: Dockerized deployment with Nginx (Gzip compression & caching)
 
-## Expanding the ESLint configuration
+## 📊 System Metrics (Desktop Only)
+- **Lines of Code**: 2,760+ accurately analyzed lines.
+- **Interface**: 16:9 optimized responsive grid.
+- **SEO**: JSON-LD structured data and OpenGraph integration.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Local Development
+```bash
+# Clone the repository
+git clone https://github.com/martintondel02/martintondel-no.git
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+# Install dependencies
+bun install
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# Start development server
+bun run dev
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Build for production
+bun run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Made with passion for innovation and technology.*
